@@ -24,6 +24,11 @@ We are a small cloud and hosting services company. This page links to the things
 - **Guides**: practical walkthroughs for identity, email security and Microsoft 365 operations, with Microsoft Learn sources and licence notes.
   https://www.cloudekhosting.com/blog.html
 
+## Open-source repositories
+
+- **[cloudek-sysadmin-toolkit](https://github.com/cloudek-hosting-team/cloudek-sysadmin-toolkit)**: read-only PowerShell scripts for Microsoft 365, Azure, Active Directory, IIS and Windows Server, with AI-assisted troubleshooting guides and an Azure Functions starter.
+- **[nemesiis-exposure-check](https://github.com/cloudek-hosting-team/nemesiis-exposure-check)**: checks IIS servers for NemesIIS (CVE-2026-142748) and CVE-2026-105519.
+
 ## OpsPilot
 
 OpsPilot is our read-only Microsoft 365 review workspace. It reads and reports; it never changes a tenant.
