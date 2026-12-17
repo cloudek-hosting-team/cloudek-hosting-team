@@ -27,7 +27,11 @@ We are a small cloud and hosting services company. This page links to the things
 ## Open-source repositories
 
 - **[cloudek-sysadmin-toolkit](https://github.com/cloudek-hosting-team/cloudek-sysadmin-toolkit)**: read-only PowerShell scripts for Microsoft 365, Azure, Active Directory, IIS and Windows Server, with AI-assisted troubleshooting guides and an Azure Functions starter.
-- **[nemesiis-exposure-check](https://github.com/cloudek-hosting-team/nemesiis-exposure-check)**: checks IIS servers for NemesIIS (CVE-2026-142748) and CVE-2026-105519.
+- **[nemesiis-exposure-check](https://github.com/cloudek-hosting-team/nemesiis-exposure-check)**: checks IIS servers for NemesIIS (CVE-2026-142748), CVE-2026-105519 and IIS2Bleed (CVE-2026-145705), and finds signs of compromise by the NemesIIS Autohunt worm. One server or a fleet.
+- **[email-auth-check](https://github.com/cloudek-hosting-team/email-auth-check)**: checks SPF (with the 10-lookup limit), DKIM, DMARC, MX, MTA-STS, TLS-RPT and BIMI from the command line. One Python file, no dependencies.
+- **[dmarc-check-action](https://github.com/cloudek-hosting-team/dmarc-check-action)**: a GitHub Action that fails a workflow when a domain's SPF or DMARC breaks.
+- **[cert-toolkit](https://github.com/cloudek-hosting-team/cert-toolkit)**: Bash and OpenSSL scripts for CSRs with SANs, PFX to PEM, certificate expiry and chain checks.
+- **[awesome-m365-admin](https://github.com/cloudek-hosting-team/awesome-m365-admin)**: hand-picked docs, free tools and scripts for Microsoft 365, Entra ID and Exchange Online admins.
 
 ## OpsPilot
 
